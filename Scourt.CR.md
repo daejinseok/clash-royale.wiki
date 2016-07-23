@@ -30,6 +30,7 @@
 
 
 ## 건의 및 연락처
+https://www.facebook.com/groups/279848922372488/
 daejin.seok@gmail.com
 
 건의 사항이나 불만스러운 것이 있다면 게임내에 채팅창에 적어도 좋고,
