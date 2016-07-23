@@ -30,7 +30,8 @@
 
 
 ## 건의 및 연락처
-- https://www.facebook.com/groups/279848922372488/
+- https://www.facebook.com/groups/scourt.cr/
+- scourt.cr@groups.facebook.com
 - daejin.seok@gmail.com
 
 건의 사항이나 불만스러운 것이 있다면 게임내에 채팅창에 적어도 좋고,
